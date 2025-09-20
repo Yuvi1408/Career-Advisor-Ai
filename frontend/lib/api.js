@@ -1,7 +1,8 @@
 import axios from 'axios';
 
 const apiClient = axios.create({
-  baseURL: 'http://127.0.0.1:8000/api', // Your FastAPI server address
+  // Use your live Render backend URL
+  baseURL: 'https://career-advisor-ai.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },
