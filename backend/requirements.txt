@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+pypdf
+google-generativeai
+googletrans-py
+python-multipart
+gunicorn 
